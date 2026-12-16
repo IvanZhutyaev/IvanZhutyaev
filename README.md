@@ -10,24 +10,6 @@ to desktop applications and system-level software.
 
 ---
 
-## Featured project · [Vector](https://github.com/IvanZhutyaev/vector)
-
-**Go · PostgreSQL · OpenAPI · Docker Compose**
-
-Our team presented Vector to the judges at a hackathon. It helps managers choose a
-process to automate and check whether a pilot meets both speed and quality targets.
-
-I built the Go API, documented it in OpenAPI and set up the services with Docker Compose.
-
-**What if a customer approves the same pilot in two tabs?** I used PostgreSQL row
-locks to keep the task status, simulated payout and audit trail consistent. A
-[concurrency test](https://github.com/IvanZhutyaev/vector/blob/v0.11.0/backend/internal/repository/pilot_transaction_test.go#L57-L104)
-checks that one approval succeeds and the other returns a conflict.
-
-[Try the demo](https://ivanzhutyaev.github.io/vector/) · [Engineering write-up](https://github.com/IvanZhutyaev/vector/blob/main/docs/pilot-acceptance.md) · [Architecture](https://github.com/IvanZhutyaev/vector/blob/main/docs/architecture.md) · [Release](https://github.com/IvanZhutyaev/vector/releases/tag/v0.11.0)
-
----
-
 ## Engineering Focus
 
 - Backend development with **Java & Go**
@@ -79,6 +61,11 @@ The system provides a shared backend for Web, SPA, CLI and Android clients.
 
 A Go-based event delivery platform built with PostgreSQL and NATS JetStream for reliable asynchronous message processing.
 Includes webhook delivery, retry handling, idempotency, and dead-letter processing.
+
+### [Vector](https://github.com/IvanZhutyaev/vector)
+
+AI-powered platform that helps teams analyze business processes, estimate
+the return on automation and track pilot results.
 
 ### [Cluster](https://github.com/IvanZhutyaev/Cluster)
 
